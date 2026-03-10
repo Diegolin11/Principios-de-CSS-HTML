@@ -1,0 +1,84 @@
+*{
+    margin: 0;/*Quita los margenes externos por defecto*/
+    padding: 0;/*Quita el relleno interno por defecto*/
+    box-sizing: border-box;/*Asegura que el tamaño del contenedor incluya el margin y padding*/
+}
+
+/*El aterisco significa el selector universal, selecciona todos los elementos de la pagina*/
+/*Estilos para toda la pagina*/
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: rgb(41, 43, 42);
+    color: rgb(255, 255, 255);
+}
+
+/*Estilos para el encabezado*/
+header{
+    background-color: rgb(4, 128, 0);
+    color: azure;
+    padding: 15px 30px;
+
+    /*Flexbos es un sistema moderno para alinear elementos*/
+    display: flex; /*Activa el modo flexible*/
+    justify-content: space-between; /*Centra a extremos*/
+    align-items: center; /*Centra vertinal*/
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    gap: 10px; /*Espacio entre la imagen y el texto*/
+}
+
+.logo img{
+    /*border-radius: 50%; Redondea los bordes y al 50 lo hace circular*/
+    height: 40px;
+    width: auto;
+}
+nav ul{
+    list-style: none; /*Quita los estilos de enlace*/
+    display: flex;
+    gap: 20px;
+}
+
+nav a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #ffcc00;
+}
+
+main{
+    max-width: 800px;
+    margin: 40px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1{
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+main img{
+    width: 100%;
+    padding: 20px;
+    background-color: #2c3e50;
+    color: white;
+    margin-top: 50px;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #2c3e50;
+    color: white;
+    margin-top: 50px;
+}

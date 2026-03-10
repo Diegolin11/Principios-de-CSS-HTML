@@ -1,0 +1,37 @@
+.slider-content{
+    width: 100%;
+    max-width: 800px;
+    margin: 40px auto;
+    overflow: hidden; /* Oculta el contenido que se desborda del contenedor */
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.slider-track{
+    display: flex;
+    width: 300%; /* Ancho total para 3 imágenes */
+    animation: desplazamiento 12s infinite; /* Animación continua */
+
+    img{
+        width: 33.33%; /* Cada imagen ocupa un tercio del ancho del track */
+        height: auto;
+    }
+}
+
+@keyframes desplazamiento {
+    0% , 20% {
+        transform: translateX(0); /* Comienza en la posición inicial */
+    }
+
+    33% , 53% {
+        transform: translateX(-33.33%); /* Desplaza a la segunda imagen */
+    }
+
+    66% , 86% {
+        transform: translateX(-66.66%); /* Desplaza a la tercera imagen */
+    }
+
+    100% {
+        transform: translateX(0); /* Vuelve a la posición inicial */
+    }
+}

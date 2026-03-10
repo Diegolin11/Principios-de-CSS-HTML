@@ -1,0 +1,409 @@
+Absolute file path
+es el camino para llegar al destino final deseado
+osea que simplemnte es un archivo al que vamos a llegar simplemnte a 
+a través de su ruta.
+
+relative file path
+
+
+la estructura de un archivo html simepre va a partir de
+
+<!DOCTYPE html>
+
+
+
+CSS 
+Para hacer css en alguna pagina se pude hacer de tres formas
+
+en linea: osea ir dandole estilo linea por linea 
+de manera interna: abres un apartado en el mismo documento para asignar el css y es si solo es una pagina
+y externa que es la mas ocupada creas el estilo en un documento aparte y los enlasas y se usas cuando tienes 
+multiples paginas web
+
+
+un seleccionador de cosas en css se hace de la siguiente manera
+
+
+selecciona un etiqueta en especifico
+
+h1{
+    color:blue
+}
+
+
+Clases 
+La clase es un atributo que podemos añadir a cualquier elemento de html
+ahora supongamos que 
+
+    <h2>Como estas</h2>
+    <h3>Bien</h3>
+    <h3 class="floor">Okey</h3>
+
+    en el h3 tres tenemos la clase floor
+    y la usamosmen css de la manera 
+
+    .floor{
+
+    }
+    siempre se invoca con el puunto
+
+
+    ID Selector 
+    se usa con la tecla gato #
+    se usa igual que la clase selector solo que al momento de llamrla
+    se hace con la tecla gato 
+    ademas de que el id selector solo se puede aplicar a un solo elemento
+
+
+    otra manera es usar draggable y podemos fdarle el valor de true or false 
+    y lo mandamos atraer dependiento en que lo usemos
+
+    p[draggable]{
+
+    }
+    puede ser asi que esta apuntando al verdadero o puede ser
+    p[draggable = "false"]{
+
+    }
+
+    SELECTOR UNIVERSAL
+    *{
+
+    }
+    es un asterisco
+    y eso aplica o hace el cambio a todo el docuemtno html 
+
+
+
+    TAMAÑO DE IMAGENES 
+
+    weidth
+    Height
+
+
+
+
+
+    PROPIEDADES DE LOS ELEMENTOS CSS
+
+    COLOR DEL FONDO 
+    html{
+        background-color: red
+    }
+
+    y color es para el texto
+
+    APARIENCIA DEL TEXTO
+
+    1. Font size TAMAÑO DE FUENTE
+    se puede agregar en px pixeles o pt puntos
+    un pixel 1/96 de una pulgada 
+    ose el tamaño de un px es de 0.26mm
+
+    el tamaño de un punto es de 0.35mm aprox
+
+    Tambien tenemos a 
+
+    em que se conceta con el padre bueno con el font size padre 
+    
+
+    rem la diferencia de este es que va con el html osea con el html raiz
+
+
+    FONT-WEIGHT
+    se puede poner normal o negrita que negrita es bold
+
+    lighter es menor a 100 or bolder mayor a 100  es realtive to parent 
+    number es el color de la negrita 100-900
+
+    FONT-FAMILY
+    Este determina el aspecto del texto 
+
+
+    Alineacion del texto 
+    en css se usa 
+
+    text-aling: center, left, right, start and end 
+
+
+    OTRAS PROPIEDADES DE CSS
+
+    Todo esto forma el famoso modelo de caja 
+
+    WIDTH ANCHO
+    Height alto
+
+    MARGIN que es el margen 
+    el margin o margen es la parte que esta fuera del borde 
+
+    PADDING que es el relleno 
+    EL PADDING añade relleno o espacio en tre el elemento y el borde
+
+    el margin y el padign son similares al borde y Tambien parecidos 
+    al border-width 
+
+
+
+
+    BORDER QUE ES EL BORDE
+
+    se compone de tres cosas 
+
+    border: 1grosor del borde, 2estilo del borde y el 3 es el color
+    Tambien puedes usar border-top 
+    te deshaces de la frontera del tope superior 
+
+    DESPUES TENEMOS 
+    border-width que es la anchura del borde y toma un maximo de 4 valores
+    en este caso el primero es el marco superior, el segundo es el marco derecho
+    el tercero el marco inferior y el cuarto el marco izquierdo 
+
+    VA en sentido de las manesillas del reloj 
+    o solo puedes usar dos numeros y se adjuntan directo el 1y3 y el 2y4
+    border-width: 0px 10px 20px 30px;
+
+    
+
+
+    DIV division content
+    Son divisiones de contenido las cuales pueden contener contenido 
+    entre las etiquetas de apertura y cierre 
+
+
+    Cascading style
+
+    reglas generales de importancia
+
+    Position 
+    si un elemento color lo usamos en la primera linea de codigo
+    pero despues ese mismo elemento lo cambiamos en la liena 5 por decir
+    el elemento cascada se aplicara al elemento que este mas abajo
+
+
+
+    especificity
+    el menos especifico es el elemnto como un li o h1 o asi 
+    el que sigue es el class selector 
+    de ahi un atributo como draggable 
+    el mas especifico es el selector de ID ya que se enfoca en un solo elemento
+
+
+    Type
+    el orden en que se toma la importancia es 
+    en linea es el mas gerarquico
+    interno 
+    externo css
+
+
+    Importance  
+
+    si a una linea de css le agregas important! entonces esa sera la regla mas 
+    importante en ese elemento 
+
+
+    Combinacion de selectores 
+
+    vamos a tner nuestros divisiones de contenido osea un div y despues
+    vemo que hay dentro de ese div y supongamos que hay un h3 y un pharagrap
+    y solo queremos a afectar a p sin necesidad de poner ids y clases para cada uno 
+    asi que al div le damos una clase 
+
+    y apuntamos normal 
+    supongamos que la clase es luz 
+
+    .luz apuntamos y luego a que en este caso queremos cambiar a p 
+
+    por tanto queda asi
+
+    .luz p{
+
+    }
+
+    COMBINACIONES DE SELECTORES 
+
+    1. group puedes tener 2 o 3 selectores y a eso le aplica el estilo
+    selector, selector{
+
+    }
+    puedes agrupar id clases o demas siempre y cuando este divididos por la 
+    com 
+    se ve algo asi 
+    h1, h2, #class{
+    color: blueviolet;
+    }
+
+    2. CHILD o hijo 
+    puedes usar este para seleccionar un hijo de otro selector
+    y lo haces usando >
+    pero solo puede hacerse dentro de los que esten anidados
+    parent > child 
+
+    lo que hace es que del padre apunta a un hijo y hace las modificaciones 
+    no es como que seleccione el colore del padre y se aplica al hijo
+
+    .box > p{
+    color: #B22222;
+    }
+
+    quiere decir que apuntamos a la clase caja y despues al hijo que es p
+    y ahi es a donde vamos a dar color pero debe estar inmediatamente debajo
+    del padre si tiene mas niveles de produndidad entonces no hara nada
+
+    DESCENDANT 
+    es la combinacion decendiente y usa el ancestro y despues el descendiente
+    y solo se separan por un espacio
+
+    en este caso puede apuntar desde un div a todos los niveles sin necesidad 
+    de que se un hijo
+    
+    .box li{
+    color: blue;
+    }
+
+    CHAINING SELECT
+    O encadenamiento de selectores
+    es parecido al anterior pero este se aplica a todas las instancias que son
+    verdaderas 
+    y estos se hace sin necesidad de espacios 
+
+    .box li.done{
+    color: green;
+    } yo se un espacio porque si pero pudo haber quedado li.done
+
+    y la combinacion que en este caso ya es lo que yo hice en el anteriro 
+
+    Position
+    tatic statico:l posicionamiento estático (position: static) significa que el elemento se coloca automáticamente según el orden 
+    del documento, sin poder moverse con propiedades como top, left, right o bottom.
+
+    relative:Se puede mover en relaciona a donde deberia estar y es relativo en
+    cuanto a su ubicacion 
+
+    Absolut: es relativo al ancestro posicionado mas cercano
+    asi que tienes que estar seguro de que quieres posicionarlo en ralacion
+    a otro elemento asi que es forsozo que se configure al ancestro para 
+    usar el absoluto 
+
+    y Tambien podemos usar z-index esto posiciona de manera absoluta pero enfrente 
+    o atras de A y tanto puede subir como bajar o moverse de izquierda a derecha 
+
+    Fixed fijo: esta es relativa a la esquina superior izquierda de la ventana del navegador  
+    la diferencia es que cuando se fija aun que te desplaces haci arriba o hacia
+    abajo esta seguira en la misma posicion en relacion con el navegador
+
+   
+
+
+
+    CSS DISPLAY 
+    DISEÑO DE SITIOS web
+
+    DISPLAY Propertie 
+    tiene muchos valores posibles 
+
+    INLINE 
+    NOS PERMITE TENER elementos que van en la misma linea con span 
+    pero no cambia altura ni anchura asi que solo abarca el tamaño del 
+    parrafo
+
+    BLOCK
+    nos permite incertar altura y anchura o bueno modificarlas 
+    pero no los deja juntos en el mismo eje de las Y si no que las baja al 
+    X
+    
+    INLINE-BLOCK cambia ambas al mismo timepo tanto la anchura como la altura
+    pero las matiene en la misma linea osea en las Y 
+
+    
+
+    CSS FLOAT
+    nos permite envolver texto al rededor de un elemento en particular
+
+
+    en este caso float es la propiedad y le podemos dar el valor de 
+    left o right 
+
+    clear es otra propiedad que lo que hace es que a los elementos que envuelven 
+    al float les quita esa responsabilidad de envolverlos
+    de igual manera puede ser a la izquierda o la derecha 
+    o usar clear:both
+    que no alinea ni a la derecha ni a la izquierda
+
+    
+    
+    
+    Sitio Web RESPONSIVE
+
+    Esto quiere decir que nuestro sitio web respondan a los cambios de tamaño
+    de cada dispositivo y hay cuatro maneras de hacer responsivo un sitio
+
+    1. Media Queries 
+
+    para usar Media Queries siempre tenemos que iniciarlo con 
+    @media y establecer el tamaño maximo del que las cosas que esten dentro 
+    no superen ese tamaño en este caso se establece con max-width 600px o mas 
+
+    se veria algo asi 
+    @media (max-width: 600 px){
+        h1{
+            font-size: 15 px:
+        }
+    }
+
+    max-width Tambien puede ser cambiado por min-width lo que hacen ambos
+    es establecer el maximo o minimo a lo que se puede agrandar o encoger 
+    una pantalla manteniendo el diseño por eso se vuelve responsivo
+
+    y tambien puedes usar ambos para establecer un rango 
+    solo que ojo esto sirve si pones min y despues width 
+
+    si lo haces al reves cambia la funcionalidad completamente 
+
+    Media query va en style 
+
+    
+    
+    2. CSS GRID
+
+    lo mandamos a traer  en la clase o id o lo que queramos como 
+    display grid 
+    luego columnas como grid-template-colums 1fr 1fr cada fr representa 
+    una comlumna osea fraccion 
+     
+     despues grid-template-rows: 100px 200px 200px esto lo que hace 
+     es que va a crear tres filas con ese tamaño
+
+     gap es el espacio que debe haber entre ellas
+
+     first{
+        grid-column: span2 se refiere a las dos columnas que hay 
+     }
+          y a la trjeta ya solo le da un color  
+    
+    
+    . CSS FLEXBOX
+
+    se lo aplicas en general a un div con mas div dentro ya que 
+    lo que va hacer es acomdarlos de manera horizontal o vertical 
+
+
+    el felx se establece deste el div padre 
+    eso es lo que da el orden 
+    #lista{
+    background-color: rgb(93, 179, 240);
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex; es este
+    }
+
+    y a las tarjetas que crea las propiedades que podemos darles 
+    en este caso flex el espacio que da entre tarjetas
+    .card{
+    margin-left: 30px;
+    background-color: 93, 179, 240;
+    border: 4 px solid gray;
+    height: 40px;
+    flex: 1;
+    }
+
+    4. EXTERNAL FRAMEWORKS E.G BOOTSTRAP 

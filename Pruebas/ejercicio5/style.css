@@ -1,0 +1,92 @@
+*{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.encabezado-responsivo{
+    background-color: #e06c00;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    position: relative;
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+
+/*Ocultar */
+.checkbox-ocult{
+    display: none;
+}
+
+/*Ocultar hambuerguesa*/
+.icono-hamburguesa{
+    display: none;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.menu-navegacion{
+    display: flex;
+    gap: 20px;
+
+    ul{
+        display: flex;
+        gap: 20px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+
+        li a{
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+
+            &:hover{
+                color: #3ce7d0;
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .icono-hamburguesa{
+        display: block;
+    }
+
+    .menu-navegacion{
+        width: 100%;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: #58be82;
+
+        /*Animacio*/
+        max-height: 0;
+        overflow: hidden;  
+        transition: max-height 0.4s ease;
+
+        ul{
+            width: 100%;
+            flex-direction: column;
+            gap: 0;
+
+            li a{
+                display: block;
+                padding: 15px;
+                text-align: center;
+                border-bottom: 1px solid #2c3e50;
+            }
+        }
+    }
+
+    .checkbox-ocult:checked ~ .menu-navegacion{
+        max-height: 300px;
+    }
+}
